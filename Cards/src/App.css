@@ -1,0 +1,83 @@
+#root{
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+body{
+  background: linear-gradient(
+    45deg,
+     #F7A900,
+     #D52065,
+     #BA1BE6
+
+  );
+  min-height: 100vh;
+}
+.card{
+  width: 280px;
+  height: 420px;
+  background-color: #F7F7F7;
+  border: 2px solid black;
+  border-radius: 20px;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  top: 100px;
+  overflow: hidden;
+
+}
+.circle{
+  width:400px;
+  height: 300px;
+  border-radius: 50%;
+  position: absolute;
+  top:-120px;
+  left:-6px;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.btn{
+  background-color: yellowgreen;
+  color: white;
+  border: 1px solid yellow;
+  width: 120px;
+  border-radius:20px;
+  display: block;
+  margin: 20px auto;
+  padding: 12px 20px;
+ 
+}
+.prg{
+  padding-top: 60px;
+  text-align: justify;
+}
+h1,p,button{
+  position: relative;
+  z-index: 0;
+}
+.card:nth-child(1) .circle{
+  background-color: #F7A800;
+}
+.card:nth-child(2) .circle{
+  background-color: #D52065;
+}
+.card:nth-child(3) .circle{
+  background-color: #B500F7;
+}
+
+.card:nth-child(1) .btn{
+  background-color: #F7A800;
+}
+.card:nth-child(2) .btn{
+  background-color: #D52065;
+}
+.card:nth-child(3) .btn{
+  background-color: #B500F7;
+}
